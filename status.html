@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Orion service status.">
+  <title>Status</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='58' fill='%234285f4'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"><span class="loader-ring"></span></div>
+  <header class="site-header">
+    <div class="top-bar">
+      <img class="brand-logo" src="https://media.istockphoto.com/id/2174296274/vector/atom-logo-vector-icon-illustration.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=H8jLXqGcSDGgH_AFsuRM7KwQ6oaqUevGemjgfb_Zzao=" alt="Atom logo">
+      <span class="online-badge">
+        <span class="online-dot"></span>
+        <span class="online-count">Connecting…</span>
+      </span>
+      <nav class="nav-tabs" aria-label="Main navigation">
+        <a class="nav-tab" href="index.html">Home</a>
+        <a class="nav-tab" href="products.html">Products</a>
+        <a class="nav-tab" href="status.html" aria-current="page">Status</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="page-content status-page">
+    <p class="page-eyebrow">Status</p>
+    <div class="status-card">
+      <div class="status-head">
+        <span class="online-dot" aria-hidden="true"></span>
+        <div>
+          <h1>All systems operational</h1>
+          <p>Orion services are running normally.</p>
+        </div>
+      </div>
+      <div class="status-stats" aria-label="Product detection status">
+        <div class="stat-box stat-undetected">
+          <strong>0</strong>
+          <span>Undetected</span>
+        </div>
+        <div class="stat-box stat-testing">
+          <strong>0</strong>
+          <span>Testing</span>
+        </div>
+        <div class="stat-box stat-detected">
+          <strong>0</strong>
+          <span>Detected</span>
+        </div>
+      </div>
+      <div class="status-grid">
+        <div class="status-service">
+          <span>Store</span>
+          <strong>Operational</strong>
+        </div>
+        <div class="status-service">
+          <span>Checkout</span>
+          <strong>Operational</strong>
+        </div>
+        <div class="status-service">
+          <span>Product updates</span>
+          <strong>Operational</strong>
+        </div>
+        <div class="status-service">
+          <span>Discord support</span>
+          <strong>Operational</strong>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

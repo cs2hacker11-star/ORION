@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Buy page.">
+  <title>Buy</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='58' fill='%234285f4'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"><span class="loader-ring"></span></div>
+  <header class="site-header">
+    <div class="top-bar">
+      <img class="brand-logo" src="https://media.istockphoto.com/id/2174296274/vector/atom-logo-vector-icon-illustration.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=H8jLXqGcSDGgH_AFsuRM7KwQ6oaqUevGemjgfb_Zzao=" alt="Atom logo">
+      <span class="online-badge">
+        <span class="online-dot"></span>
+        <span class="online-count">Connecting…</span>
+      </span>
+      <nav class="nav-tabs" aria-label="Main navigation">
+        <a class="nav-tab" href="index.html">Home</a>
+        <a class="nav-tab" href="products.html">Products</a>
+        <a class="nav-tab" href="status.html">Status</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="page-content" data-buy-page>
+    <p class="page-eyebrow">Checkout</p>
+    <h1>Buy</h1>
+    <div class="checkout-boxes">
+      <div class="checkout-slot" aria-label="Checkout area"></div>
+      <div class="checkout-slot checkout-slot-tall" aria-label="Second checkout area">
+        <div class="checkout-mini-grid">
+          <div class="checkout-mini-box checkout-mini-filled">
+            <span class="mini-label">1 Day licence</span>
+            <span class="mini-price">£0.00</span>
+          </div>
+          <div class="checkout-mini-box checkout-mini-filled">
+            <span class="mini-label">3 Day licence</span>
+            <span class="mini-price">£0.00</span>
+          </div>
+          <div class="checkout-mini-box checkout-mini-filled">
+            <span class="mini-label">1 Week licence</span>
+            <span class="mini-price">£0.00</span>
+          </div>
+          <div class="checkout-mini-box checkout-mini-filled">
+            <span class="mini-label">1 Month licence</span>
+            <span class="mini-price">£0.00</span>
+          </div>
+          <div class="checkout-mini-box checkout-mini-wide checkout-mini-filled">
+            <span class="mini-label">Lifetime</span>
+            <span class="mini-price">£0.00</span>
+          </div>
+        </div>
+        <button class="checkout-buy" type="button">
+          <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+            <path d="M2 10h20"></path>
+          </svg>
+          Buy Now
+        </button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
